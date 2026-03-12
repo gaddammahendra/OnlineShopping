@@ -1,0 +1,12 @@
+=== SHOP RECEIPT ===
+Date: 25-12-2025 21:22:26/n/nItems Purchased:
+-----------Milk X2 =Rs. 100.0
+
+------------------
+Subtotal: Rs. 90.0
+Tax (10%): Rs. 9.0
+Delivery Charge: Rs. 50.0
+------------------
+Final Amount: Rs. 149.0
+
+==============
